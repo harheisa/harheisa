@@ -29,5 +29,5 @@ Verkkoselaimessa toimiva klassinen matopeli. Tehty VS Coden Copilot-avustimen av
 
 ### [BookSuggestions](https://github.com/harheisa/booksuggestions-webproject)
 Avoimen rajapinnan palvelu, jonka kautta voi etsiä kirjoja, tarkastella kategorioiden suosituimpia kirjoja, luoda lukulistoja ja antaa omia arvosanoja kirjoille.
-* **Teknologiat:** React & Vite, React Router (for routing the pages), Bootstrap & React Bootstrap (responsive layout), React Icons (UI Icons), Open Library API (for searching book data and cover images)
+* **Teknologiat:** React & Vite, React Router, Bootstrap & React Bootstrap, React Icons, Open Library API
 * **Kohokohdat:** Kevyt ja yksinkertainen verkkotyökalu kirjojen etsimiseen ja listojen ylläpitoon sekä arvostelujen mahdollistamiseen.
