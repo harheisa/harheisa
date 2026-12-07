@@ -31,3 +31,8 @@ Verkkoselaimessa toimiva klassinen matopeli. Tehty VS Coden Copilot-avustimen av
 Avoimen rajapinnan palvelu, jonka kautta voi etsiä kirjoja, tarkastella kategorioiden suosituimpia kirjoja, luoda lukulistoja ja antaa omia arvosanoja kirjoille.
 * **Teknologiat:** React & Vite, React Router, Bootstrap & React Bootstrap, React Icons, Open Library API
 * **Kohokohdat:** Kevyt ja yksinkertainen verkkotyökalu kirjojen etsimiseen ja listojen ylläpitoon sekä arvostelujen mahdollistamiseen.
+
+### [TrainArrivalTracker](https://github.com/harheisa/asema_prokkis)
+Reaaliaikainen Python-web-sovellus, joka seuraa valitun suomalaisen rautatieaseman (oletuksena Kuopio) saapuvia matkustajajunia hyödyntäen Fintrafficin avointa Digitraffic-rajapintaa.
+* **Teknologiat:** Python 3.11+, Pydantic v2, httpx, Streamlit, Pandas, Pytest, Ruff, GitHub Actions
+* **Kohokohdat:** Reaaliaikainen Python-web-sovellus valitun rautatieaseman saapuvien junien ja myöhästymisten seurantaan Digitrafficin avoimen rajapinnan avulla.
