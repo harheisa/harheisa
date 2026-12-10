@@ -12,6 +12,12 @@ Kaikenlaisesta ohjelmistokehityksestä ja käytännönläheisestä koodaamisesta
 
 ## Esittelyssä olevat projektit
 
+
+### [BookSuggestions](https://github.com/harheisa/booksuggestions-webproject)
+Avoimen rajapinnan palvelu, jonka kautta voi etsiä kirjoja, tarkastella kategorioiden suosituimpia kirjoja, luoda lukulistoja ja antaa omia arvosanoja kirjoille.
+* **Teknologiat:** React & Vite, React Router, Bootstrap & React Bootstrap, React Icons, Open Library API
+* **Kohokohdat:** Kevyt ja yksinkertainen verkkotyökalu kirjojen etsimiseen ja listojen ylläpitoon sekä arvostelujen mahdollistamiseen.
+
 ### [Elokuvapalveluiden hintalaskuri](https://github.com/harheisa/elokuvapalveluiden_hintalaskuri)
 Arch Linux -ympäristöön rakennettu täyden palvelun verkkosovellus, joka vertailee suoratoistopalveluiden kuukausihintoja ja vuokravaihtoehtoja.
 * **Teknologiat:** Python (Flask), Gunicorn, Nginx, Systemd, nftables, HTML/CSS/JS
@@ -27,10 +33,10 @@ Verkkoselaimessa toimiva klassinen matopeli. Tehty VS Coden Copilot-avustimen av
 * **Teknologiat:** HTML5, CSS3, JavaScript
 * **Kohokohdat:** Kevyt selainpohjainen toteutus ja selkeä pelilogiikka.
 
-### [BookSuggestions](https://github.com/harheisa/booksuggestions-webproject)
-Avoimen rajapinnan palvelu, jonka kautta voi etsiä kirjoja, tarkastella kategorioiden suosituimpia kirjoja, luoda lukulistoja ja antaa omia arvosanoja kirjoille.
-* **Teknologiat:** React & Vite, React Router, Bootstrap & React Bootstrap, React Icons, Open Library API
-* **Kohokohdat:** Kevyt ja yksinkertainen verkkotyökalu kirjojen etsimiseen ja listojen ylläpitoon sekä arvostelujen mahdollistamiseen.
+### [Order to Ledger](https://github.com/harheisa/orderToLedger_proc)
+ASP.NET Core (.NET 10)- ja PostgreSQL-pohjainen palvelu, joka muuntaa maksettujen tilausten webhook-ilmoitukset kirjanpitotositteiksi ilman tuplakirjauksia tai tilausten katoamista, vaikka kirjanpitojärjestelmä olisi poissa käytöstä.
+* **Teknologiat:** C#, .NET 10, ASP.NET Core, EF Core, PostgreSQL, xUnit
+* **Kohokohdat:** Muuntaa maksettujen tilausten webhookit kirjanpitotositteiksi: HMAC-tarkistus, tietokantatason idempotenssi, FOR UPDATE SKIP LOCKED -uudelleenyritykset ja virhejonon uudelleenajo.
 
 ### [TrainArrivalTracker](https://github.com/harheisa/asema_prokkis)
 Reaaliaikainen Python-web-sovellus, joka seuraa valitun suomalaisen rautatieaseman (oletuksena Kuopio) saapuvia matkustajajunia hyödyntäen Fintrafficin avointa Digitraffic-rajapintaa.
